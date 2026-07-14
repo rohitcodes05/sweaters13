@@ -1,0 +1,8 @@
+main{
+navbar - home shop lookbook   beiges    about news cart
+h1 - sweaters - font added 
+left bottom element with h3 -product details  and lorem5
+material - h3  
+bottom bar - left - new collection ,, right shop the look 
+3 images in main below h1 
+}

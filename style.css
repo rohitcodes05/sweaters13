@@ -1,0 +1,111 @@
+@font-face{
+    font-family: 'CSCarys-Regular_demo';
+    src: url('/fonts/CSCarys-Regular_demo.otf') format('opentype');
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+}
+
+#main {
+    height: 100%;
+    width: 100%;
+    
+}
+
+#navbar{
+    padding: 20px;
+    width: 100%;
+    height: 50px;
+    
+
+}
+
+#navbar a{
+    text-decoration: none;
+    color: black;
+    padding: 10px;
+    
+}
+
+h1{
+    text-align: center;
+    margin-top: 20px;
+    font-size: 250px;
+    font-weight: 100;
+    font-family: 'CSCarys-Regular_demo';
+
+}
+
+#lftbottom{
+    
+    width: 15%;
+    margin-left: 50px;
+    margin-top: 60px;
+    padding-top: 10px;
+
+}
+
+#lftbottom h3{
+    padding: 5px;
+    font-size: 20px;
+}
+
+#lftbottom p{
+    padding: 5px;
+    font-size: 15px;
+}
+
+#lftbottom h4{
+    padding: 5px;
+    font-size: 20px;
+}
+
+#bottombar{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    
+    width: 100%;
+   
+}
+
+#bottombar a{
+    text-decoration: none;
+    color: black;
+    padding:7px;
+    font-size: 18px;
+    font-weight: 500;
+    
+}
+
+#main>img{
+    position: absolute;
+  
+    
+}
+
+#first{
+    top: 50%;
+    height: 280px;
+    left: 50%;
+}
+
+#second{
+    top: 45%;
+    height: 280px;
+    left: 35%;
+}
+
+#third{
+    top: 35%;
+    height: 280px;
+    width: 220px;
+    left: 65%;
+}
